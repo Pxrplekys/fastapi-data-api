@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+.venv/
+.env.*
+
+# Docker
+pgdata/
+*.log
+
+# VS Code
+.vscode/
+
+# Tests
+.coverage
+.pytest_cache/
+
+# OS
+.DS_Store
+Thumbs.db
